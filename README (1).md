@@ -50,7 +50,7 @@ todo-app/
 
 ## 📸 Screenshot
 
-![To-Do App screenshot](screenshot .png)
+![To-Do App screenshot](screenshot.png)
 
 ## 📌 Notes
 
